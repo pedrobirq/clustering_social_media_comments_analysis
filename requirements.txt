@@ -1,0 +1,30 @@
+# === Базовые научные вычисления и статистика ===
+numpy>=1.26.0,<2.2.0
+pandas>=2.1.0
+scipy>=1.11.0
+scikit-learn>=1.4.0
+tqdm>=4.66.0
+
+# === Глубокое обучение и эмбеддинги ===
+transformers>=4.40.0
+sentence-transformers>=3.0.0
+
+# === Тематическое моделирование и кластеризация ===
+bertopic>=0.16.3
+umap-learn>=0.5.6
+hdbscan>=0.8.38
+
+# === Русскоязычный NLP, морфология и валидация когерентности ===
+razdel>=0.5.0
+pymorphy3>=2.0.2
+pymorphy3-dicts-ru>=2.4.417150
+nltk>=3.8.1
+emoji>=2.12.0
+gensim>=4.3.2
+
+# === Визуализация и среда Jupyter ===
+matplotlib>=3.8.0
+seaborn>=0.13.2
+plotly>=5.22.0
+nbformat>=5.10.4
+ipywidgets>=8.1.2

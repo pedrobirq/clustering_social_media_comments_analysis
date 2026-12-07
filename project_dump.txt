@@ -1,0 +1,11 @@
+=== PROJECT STRUCTURE ===
+data/pilot/vktexts.txt
+documentation/BERTopic.md
+documentation/Clusters_quality_metrics.md
+documentation/Corpus_statistics.md
+documentation/Pragmatic_features.md
+dump_script.py
+notebooks/BERTopic_pilot.ipynb
+README.md
+requirements.txt
+results/pilot/pilot_summary.json
