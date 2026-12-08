@@ -1,0 +1,62 @@
+{
+  "config": {
+    "data_path": "data\\pilot\\vktexts.txt",
+    "output_dir": "results\\pilot",
+    "random_state": 52,
+    "sample_size": 50000,
+    "max_raw_lines_scan": 500000,
+    "min_cyrillic_words": 4,
+    "max_words": 300,
+    "min_cyrillic_ratio": 0.6,
+    "embedding_model_name": "intfloat/multilingual-e5-base",
+    "embedding_batch_size": 256,
+    "force_recompute_embeddings": false,
+    "umap_n_neighbors": 15,
+    "umap_n_components": 5,
+    "umap_min_dist": 0.0,
+    "umap_metric": "cosine",
+    "hdbscan_min_cluster_size": 60,
+    "hdbscan_min_samples": 15,
+    "hdbscan_selection_method": "eom",
+    "top_n_words": 10,
+    "vectorizer_min_df": 5,
+    "vectorizer_max_df": 0.85,
+    "mmr_diversity": 0.3,
+    "outlier_reduction_threshold": 0.55,
+    "top_k_clusters_profile": 15,
+    "max_docs_2d_plot": 15000
+  },
+  "load_audit": {
+    "raw_lines_read": 500000,
+    "empty_lines": 179,
+    "filtered_out_quality": 255644,
+    "exact_duplicates_removed": 638,
+    "valid_unique_candidates": 243539,
+    "final_pilot_sample": 50000
+  },
+  "corpus_lex_stats": {
+    "Количество документов (N)": 50000,
+    "Всего словоупотреблений (Tokens)": 1930777,
+    "Уникальных лемм (Types)": 73353,
+    "TTR (Types / Tokens)": 0.038,
+    "Root TTR (Индекс Гвиро)": 52.79,
+    "MTLD (на срезе 50k токенов)": 175.09,
+    "Доля гапаксов (Hapax Legomena, %)": 55.99,
+    "Медианная длина текста (слов)": 24.0,
+    "Средняя лексическая плотность (%)": 63.81
+  },
+  "validation_before_reduction": {
+    "n_topics": 45,
+    "outlier_ratio_pct": 46.53,
+    "topic_diversity": 0.8911,
+    "coherence_cv": 0.4248,
+    "coherence_npmi": -0.1735
+  },
+  "validation_after_reduction": {
+    "n_topics": 45,
+    "outlier_ratio_pct": 0.0,
+    "topic_diversity": 0.8533,
+    "coherence_cv": 0.4187,
+    "coherence_npmi": -0.1701
+  }
+}

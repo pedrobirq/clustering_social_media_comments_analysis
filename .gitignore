@@ -1,2 +1,4 @@
-results/
+results/pilot/embeddings
+results/pilot/models
+results/pilot/tables
 data/
